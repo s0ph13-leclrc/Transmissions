@@ -1,0 +1,21 @@
+=== OPERATION : BLACKOUT ===
+Date      : 2026-04-22
+Operateur : S.L.
+Status    : COMPROMISED
+
+-- JOURNAL DE TRANSMISSION --
+
+[09:14:32] Liaison établie — chiffrement AES-256 actif
+[09:14:33] Actif confirmé, en route vers le point de rendez-vous
+[09:14:35] Signal balise reçu :
+             N 48 38 10.0
+             W 01 30 41.0
+[09:14:36] Colis chiffré reçu (SHA256: a3f8c12d...)
+[09:14:47] Transfert confirmé — déplacement vers point d'exfiltration
+[09:15:01] Connexion perdue — actif hors ligne
+[09:15:02] FIN DE TRANSMISSION
+
+-- NOTE INTERNE --
+Ce fichier est classifié CONFIDENTIEL.
+Toute divulgation non autorisée est passible de poursuites
+conformément à l'article 226-13 du Code pénal français.
